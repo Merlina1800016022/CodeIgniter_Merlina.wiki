@@ -42,15 +42,36 @@ Langkah- langkah :
 
 ![6](https://user-images.githubusercontent.com/62318698/87147935-b1810000-c2d7-11ea-879d-56018900baee.PNG)
 
-8. 
+8. Setelah itu membuat tampilan untuk log in, kurang lebih seperti berikut :
+
+![tlogin](https://user-images.githubusercontent.com/62318698/87151993-0f651600-c2df-11ea-9b50-41e9dfd37bcb.PNG)
+
+
+9. Setelah membuat tampilan untuk sign up dan log in lalu membuat kode php untuk personal, seperti dibawah ini :
+
 ![tmpiln-m7](https://user-images.githubusercontent.com/62318698/87147943-b6de4a80-c2d7-11ea-8e72-b9484af55b18.PNG)
 
 
+10. Setelah itu menyamakan nama file database yang anda buat dengan yang didalamnya
 
 ![dtbs8](https://user-images.githubusercontent.com/62318698/87147961-bcd42b80-c2d7-11ea-8858-49b14ab7912b.PNG)
+
+
+11. Lalu ganti nama file di dalam file routers dengan yang sesuai anda buat
+
 ![roters9](https://user-images.githubusercontent.com/62318698/87147980-c3fb3980-c2d7-11ea-96f3-9ce18cd19893.PNG)
+
+
+12. Kode php untuk home
+
 ![homephp10](https://user-images.githubusercontent.com/62318698/87147993-c8bfed80-c2d7-11ea-8435-15c87a36da85.PNG)
+
+13. Kode php untuk personal_m
+
 ![prsnlphp-1-1](https://user-images.githubusercontent.com/62318698/87148008-cc537480-c2d7-11ea-80ad-9b4952af6a16.PNG)
+
+
+14. Hasil akhir untuk tampilan Sign Up
 ![homee](https://user-images.githubusercontent.com/62318698/87148018-d2e1ec00-c2d7-11ea-945e-74fd1e9eab55.PNG)
 
 
