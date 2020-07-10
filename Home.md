@@ -25,12 +25,28 @@ Langkah- langkah :
 ![2](https://user-images.githubusercontent.com/62318698/87147830-88606f80-c2d7-11ea-8422-251254de3012.PNG)
 
 
+4. Selanjutnya membuat database dengan nama Ci4 yang memuat tabel : Nama, No tlp, Email dan password
 
 ![3](https://user-images.githubusercontent.com/62318698/87147856-92826e00-c2d7-11ea-802f-b1a73b471b5c.PNG)
+
+5. Selanjutnya buka Aplikasi sublime Text , dan buka file framework CodeInteger yang telah di download sebelumnya. Lalu Buka file env dan rename menjadi .env , pada baris ke 17 hapus tanda # dan tambahkan text Development seperti dibawah ini ! 
+
 ![4](https://user-images.githubusercontent.com/62318698/87147887-9b733f80-c2d7-11ea-8211-a4e3145e77a9.PNG)
+
+
+6. Lalu pada bagian database ubahlah beberapa nama file yang sesuai dengan file yang anda buat. EX : nama database 
+ 
 ![5](https://user-images.githubusercontent.com/62318698/87147905-a1692080-c2d7-11ea-8dd3-f2f41fd287ab.PNG)
+
+7. Setelah itu membuat tampilan untuk Sign Up . Tampilan sign up berisi Nama, No tlp, email, password dan button submit, Kurang lebih kodenya seperti dibawah ini :
+
 ![6](https://user-images.githubusercontent.com/62318698/87147935-b1810000-c2d7-11ea-879d-56018900baee.PNG)
+
+8. 
 ![tmpiln-m7](https://user-images.githubusercontent.com/62318698/87147943-b6de4a80-c2d7-11ea-8e72-b9484af55b18.PNG)
+
+
+
 ![dtbs8](https://user-images.githubusercontent.com/62318698/87147961-bcd42b80-c2d7-11ea-8858-49b14ab7912b.PNG)
 ![roters9](https://user-images.githubusercontent.com/62318698/87147980-c3fb3980-c2d7-11ea-96f3-9ce18cd19893.PNG)
 ![homephp10](https://user-images.githubusercontent.com/62318698/87147993-c8bfed80-c2d7-11ea-8435-15c87a36da85.PNG)
