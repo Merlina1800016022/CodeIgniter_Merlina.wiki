@@ -71,8 +71,14 @@ Langkah- langkah :
 ![prsnlphp-1-1](https://user-images.githubusercontent.com/62318698/87148008-cc537480-c2d7-11ea-80ad-9b4952af6a16.PNG)
 
 
-14. Hasil akhir untuk tampilan Sign Up
+14. Hasil akhir untuk tampilan Personal / Home
+
 ![homee](https://user-images.githubusercontent.com/62318698/87148018-d2e1ec00-c2d7-11ea-945e-74fd1e9eab55.PNG)
+
+15. Hasil akhir untuk tampilan Sign Up
+
+![tmpln personlsignup](https://user-images.githubusercontent.com/62318698/87152890-b8604080-c2e0-11ea-9936-7761e41c899e.PNG)
+
 
 
 
